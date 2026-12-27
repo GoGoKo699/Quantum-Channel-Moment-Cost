@@ -1,0 +1,17 @@
+# Quantum Channel Moment Cost
+
+> Estimate one observable of m parallel uses averaged over an unknown law on qubit channels. Conditional on each fresh setting there are N identical normalized Choi programs. Batch membership is known. One independent copy of the same unknown input, with optional reference, is available per batch.
+
+## Questions and sources
+
+- [Overview](README.md) explains why applying an averaged channel independently can predict the wrong observable.
+- [Experiment and theorem](science/model.md) defines B, the allowed receiver, accuracy and charged resources.
+- [Two hard priors](science/converse.md) proves nonidentifiability above N uses and a joint-measurement lower bound through N uses.
+- [Constructive measurement](science/teleportation.md) derives the effects, success probability and zero-on-failure estimator. All attempts count.
+- [Rate and comparison](science/cost.md) proves the uniform exponential rate and the fixed-device law. The exponent is sharp. The optimal polynomial prefactor remains open.
+- [Two-port example](science/README.md) connects the proof routes. The experiment requires no efficient measurement implementation promise.
+- [Comparison with earlier work](references/RELATED_WORK.md) separates channel programming, ensemble moments and multiport teleportation. See [BibTeX](references/references.bib).
+- [Source bridge](learning/WATROUS_BRIDGE.md) explains Choi normalization and root fidelity. [Milestones](learning/MILESTONES.md) gives the dependency order for self-study.
+- [Finite validation](verification/README.md) describes how to run [the checks](verification/check.py). General claims rest on the proofs.
+
+At equal batch and request sizes and fixed accuracy, a persistent unknown channel needs linearly many batches. A fresh hidden channel each batch can require exponentially many. Independent batch draws permit joint storage and measurement. They do not permit treating different draws as a single setting.
