@@ -19,3 +19,21 @@ For the port check, Pauli matrices build the unused-port total spin operator. Di
 For the phase check, the program vectors are summed on the actual phase grids. Singular values of the product of the square roots test the formula from even and odd charge masses. The absolute tolerance is 5 times 10 to the power −9 to allow for roundoff near zero eigenvalues. The path check uses rational arithmetic for the identity and floating point for the inequalities.
 
 The last line should read `All finite checks passed.` These tests probe normalization, ordering, coherence and boundary cases. The all-size spin decomposition, statistical lower bound and uniform asymptotics require the written proofs.
+
+## Finite mixtures
+
+[Proof](../science/finite-mixtures.md) · [Script](check_finite_mixtures.py)
+
+Exact arithmetic checks equality below the threshold and separation at the threshold. This tests the replacement-channel witnesses, without simulating a tomography protocol.
+
+Run with Python 3.11 or later at the repository root, keeping assertions enabled.
+
+```bash
+python3 verification/check_finite_mixtures.py
+```
+
+Expected output follows.
+
+```text
+Finite differences for one through five hidden settings passed
+```
