@@ -187,3 +187,9 @@ Uses M19, M26, M27 · Watrous §3.2 · [Cost analysis](../science/cost.md)
 Connect the hidden moment, phase test and scored teleportation protocol. Explain why a shared setting permits pooling and why the theorem leaves gate costs and precise prefactors open.
 
 Uses M15, M24, M28, M29 · Watrous §2.2, 2.3 and 3.2 · [Experiment](../science/model.md)
+
+## A device with finitely many hidden settings
+
+How can two devices agree through moment 2r−2 but disagree at the next use? Try splitting a finite difference by sign.
+
+[Starting result](../science/model.md) · [Solution](../science/finite-mixtures.md) · [Finite example](../verification/check_finite_mixtures.py)

@@ -65,3 +65,7 @@ The [converse](converse.md) exhibits two phase laws. The [construction](teleport
 Every failed batch counts. A budget $`B`$ buys $`NB`$ Choi states and $`B`$ input copies. Unused systems may be discarded. Joint measurements, memory between batches, ancillas and known operations are unrestricted. The bounds count samples. They imply no gate complexity guarantee. In particular, the constructive measurement has many ordered outcomes.
 
 The independence assumption is across setting draws. Smooth time drift, labels identifying previous settings and correlations between successive draws would give different statistical experiments. The result leaves open the optimal polynomial factor when $`m/\sqrt N`$ diverges.
+
+## A device with finitely many hidden settings
+
+For a law on at most r qubit channels, 2r−1 Choi examples per draw suffice for all prediction lengths at polynomial batch cost with no separation promise, while 2r−2 can leave even a fixed-length prediction unidentified. See the [derivation and assumptions](finite-mixtures.md).

@@ -44,6 +44,12 @@ Run the [finite checks](verification/README.md) with Python 3.10 or later and Nu
 python3 verification/check.py
 ```
 
+## A device with finitely many hidden settings
+
+For a law on at most r qubit channels, 2r−1 Choi examples per draw suffice for all prediction lengths at polynomial batch cost with no separation promise, while 2r−2 can leave even a fixed-length prediction unidentified.
+
+[Proof and scope](science/finite-mixtures.md) · [Reproduce the calculation](verification/README.md#finite-mixtures)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

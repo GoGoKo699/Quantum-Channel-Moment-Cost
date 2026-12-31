@@ -18,3 +18,7 @@ On the constructive side there are two possible orders for the two ports. The se
 This gap between a peak score and an average cost matters at large sizes. The phase test and the heralded measurement use different mathematical objects, but the binomial tails in both have the same rate. The comparison gives a worst-case statistical law without requiring that teleportation itself be the optimal estimator.
 
 [Reproduce the calculations](../verification/README.md) · [Attribution](../references/RELATED_WORK.md) · [Learning route](../learning/MILESTONES.md)
+
+## A device with finitely many hidden settings
+
+For a law on at most r qubit channels, 2r−1 Choi examples per draw suffice for all prediction lengths at polynomial batch cost with no separation promise, while 2r−2 can leave even a fixed-length prediction unidentified. [Proof](finite-mixtures.md) · [Calculation](../verification/check_finite_mixtures.py)
